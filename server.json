@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.rudderdeck/appstore-connect-mcp",
+  "title": "App Store Connect MCP Server",
+  "description": "App Store Connect API MCP server: apps, versions, TestFlight builds, reviews, ASO, and ES256 JWT.",
+  "websiteUrl": "https://rudderdeck.com/mcp/appstore-connect",
+  "repository": {
+    "url": "https://github.com/RudderDeck/appstore-connect-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/RudderDeck/appstore-connect-mcp/releases/download/v1.0.0/appstore-connect-mcp.mcpb",
+      "fileSha256": "9fa4ebd2f27016c5fd67f476a94a5dc5773194a67148fb85aabb298e721f46cb",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ASC_KEY_ID",
+          "description": "10-character App Store Connect API Key ID.",
+          "isSecret": false,
+          "isRequired": false
+        },
+        {
+          "name": "ASC_ISSUER_ID",
+          "description": "App Store Connect Issuer UUID.",
+          "isSecret": false,
+          "isRequired": false
+        },
+        {
+          "name": "ASC_PRIVATE_KEY_PATH",
+          "description": "Local path to AuthKey_<KEYID>.p8 file.",
+          "isSecret": false,
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
