@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "api": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server/index.mjs"
+      ],
+      "env": {
+        "ASC_KEY_ID": "${ASC_KEY_ID}",
+        "ASC_ISSUER_ID": "${ASC_ISSUER_ID}",
+        "ASC_PRIVATE_KEY_PATH": "${ASC_PRIVATE_KEY_PATH}"
+      },
+      "variables": [
+        {
+          "name": "ASC_KEY_ID",
+          "title": "App Store Connect Key ID",
+          "description": "10-character API Key ID from App Store Connect > Users and Access > Integrations > App Store Connect API."
+        },
+        {
+          "name": "ASC_ISSUER_ID",
+          "title": "App Store Connect Issuer ID",
+          "description": "UUID Issuer ID displayed above your API keys in App Store Connect."
+        },
+        {
+          "name": "ASC_PRIVATE_KEY_PATH",
+          "title": "Path to AuthKey .p8 file",
+          "description": "Local path to your downloaded AuthKey_<KEYID>.p8 private key file (e.g. ~/.appstoreconnect/private_keys/AuthKey_XXXXXXXXXX.p8)."
+        }
+      ]
+    }
+  }
+}
